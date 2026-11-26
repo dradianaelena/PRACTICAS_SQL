@@ -1,3 +1,4 @@
+<img width="673" height="311" alt="Captura de pantalla 2026-11-26 a las 22 34 47" src="https://github.com/user-attachments/assets/35d8541a-8d45-4675-8e21-93627ef2fa3d" />
 
 # Prácticas 1, 2 y 3 — Tema 4 (SQL)
 
