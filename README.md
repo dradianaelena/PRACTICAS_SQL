@@ -2,7 +2,7 @@
 
 # Prácticas 1, 2 y 3 — Tema 4 (SQL)
 
-Entrega de los ejercicios correspondientes a las prácticas 1, 2 y 3 del tema 4 de SQ todo organizada por carpetas para mantener todo claro y ordenado.
+Entrega de los ejercicios correspondientes a las prácticas 1, 2 y 3 del tema 4 de SQL organizado por carpetas para mantener todo claro y ordenado.
 
 ## Estructura del repositorio
 
